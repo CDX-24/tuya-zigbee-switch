@@ -34,7 +34,7 @@ REMOTE_TUYA_BUTTON_TS0041_2:
   old_zb_models: null
   stock_manufacturer_id: null
   stock_image_type: null
-  firmware_image_type: 89586
+  firmware_image_type: 35984
   build: yes
   status: fully_supported
   info: Low power is implemented, but wasn't battle tested. Buttons swapped?
